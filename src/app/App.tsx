@@ -324,7 +324,7 @@ export default function App() {
 
           <div className="bg-white rounded-lg p-4 sm:p-6 md:p-8 shadow-lg max-w-xs sm:max-w-sm mx-auto">
             <img
-              src="/public/image.png"
+              src="/image.png"
               alt="Perfil profissional de saúde no Instagram mostrando resultados"
               className="w-full h-auto rounded-lg"
             />
